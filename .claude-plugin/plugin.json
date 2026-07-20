@@ -1,0 +1,20 @@
+{
+  "name": "over-quali",
+  "displayName": "over-quali",
+  "description": "Self-overcoming skill libraries for AI coding agents: COMPASS synthesizes missing skills, SAGE evolves underperforming ones, and engagement-bootstrap keeps both safe to run across client engagements.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Herwin Leonardo Rey Diaz"
+  },
+  "homepage": "https://github.com/hlrd93/over-quali",
+  "repository": "https://github.com/hlrd93/over-quali",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "multi-agent",
+    "skill-synthesis",
+    "self-improvement",
+    "ledger",
+    "forward-deployed-engineering"
+  ]
+}
